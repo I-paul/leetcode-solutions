@@ -318,4 +318,5 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0183-customers-who-never-order](https://github.com/I-paul/leetcode-solutions/tree/master/0183-customers-who-never-order) |
 | [0184-department-highest-salary](https://github.com/I-paul/leetcode-solutions/tree/master/0184-department-highest-salary) |
 | [0197-rising-temperature](https://github.com/I-paul/leetcode-solutions/tree/master/0197-rising-temperature) |
+| [0511-game-play-analysis-i](https://github.com/I-paul/leetcode-solutions/tree/master/0511-game-play-analysis-i) |
 <!---LeetCode Topics End-->
